@@ -1,6 +1,6 @@
 # Candidates and scoring
 
-Scored 0-20 against the judge brief (on-subject, laugh/impact, freshness, specificity, timing).
+Scored 0-20 against the judge brief (a real letter to the future self, clarity, originality of the lesson, emotional impact, letter form).
 
 - [19/20] **(chosen)** seed-phrase photo auto-backed to cloud; lesson: convenience copies secrets to places you forget
 - [17/20] kept the recovery words in a notes app; lesson: convenience is a copy machine

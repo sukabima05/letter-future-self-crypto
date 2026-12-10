@@ -16,6 +16,6 @@ Entry for the make.fun bounty [Letter to Your Future Self: One Crypto Lesson](ht
 
 ## Selection
 
-Thirteen candidates were written and scored against the published judge brief; see `candidates.md`. The chosen line scored highest on the brief's first criteria.
+Thirteen candidate lessons were written and scored against the published judge brief; see `candidates.md`. The chosen letter scored highest on the brief's first criteria.
 
 More about the competition: https://make.fun/bounty/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc
